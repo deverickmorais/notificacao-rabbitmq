@@ -1,0 +1,5 @@
+RABBITMQ_URL = "amqps://bjnuffmq:gj-YQIiEXyfxQxjsZtiYDKeXIT8ppUq7@jaragua-01.lmq.cloudamqp.com/bjnuffmq"
+QUEUE_ENTRADA   = "fila.notificacao.entrada.erick"
+QUEUE_RETRY     = "fila.notificacao.retry.erick"
+QUEUE_VALIDACAO = "fila.notificacao.validacao.erick"
+QUEUE_DLQ       = "fila.notificacao.dlq.erick"
